@@ -1,0 +1,34 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python environments and caches
+.venv/
+venv/
+backend/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local app data and databases
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+backend/tests/last_results.json
+
+# Node dependencies and generated frontend output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS and editor local files
+.DS_Store
+Thumbs.db
+.vscode/
